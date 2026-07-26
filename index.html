@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Book Circulation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1> Public Library Book Circulation Register</h1>
+</header>
+
+<div class="container">
+
+<div class="form-container">
+
+<h2>Issue Book</h2>
+
+<input type="text" id="bookId" placeholder="Book ID">
+
+<input type="text" id="title" placeholder="Book Title">
+
+<input type="text" id="member" placeholder="Member Name">
+
+<label>Issue Date</label>
+<input type="date" id="issueDate">
+
+<label>Due Date</label>
+<input type="date" id="dueDate">
+
+<label>Return Date</label>
+<input type="date" id="returnDate">
+
+<button onclick="addBook()">Issue Book</button>
+
+</div>
+
+<div class="table-container">
+
+<div class="top">
+
+<input
+type="text"
+id="search"
+placeholder="Search by title/member"
+onkeyup="searchBooks()">
+
+<select id="filter" onchange="filterBooks()">
+<option>All</option>
+<option>Issued</option>
+<option>Returned</option>
+<option>Overdue</option>
+</select>
+
+</div>
+
+<p id="count"></p>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Book ID</th>
+<th>Title</th>
+<th>Member</th>
+<th>Issue</th>
+<th>Due</th>
+<th>Return</th>
+<th>Status</th>
+<th>Days Overdue</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+<p id="message"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
